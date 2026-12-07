@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechProz Inc. | Política de Segurança da Informação (PSI v2.0)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="#visao-geral" class="logo">🛡️ TechProz <span>Inc.</span> — PSI v2.0</a>
+            <nav class="menu">
+                <a href="#visao-geral">Visão Geral</a>
+                <a href="#diretrizes">Política & Justificativas</a>
+                <a href="#classificacao">Classificação</a>
+                <a href="#laboratorio">Laboratório</a>
+                <a href="#equipe">Equipe</a>
+            </nav>
+            <button id="theme-btn" class="btn">Alternar Tema</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="visao-geral" class="hero">
+            <div class="container">
+                <span class="status-pill">● Nível de Defesa: Zero Trust Ativo | Pós-Incidente</span>
+                <h1>Política de Segurança da Informação — TechProz Inc.</h1>
+                <p>Diretrizes normativas e técnicas criadas após tentativa recente de ataque cibernético aos servidores da TechProz Inc. para blindar código-fonte proprietário, dados confidenciais de clientes e infraestrutura crítica.</p>
+                <div class="cia-grid">
+                    <div class="card"><span class="tag">PILAR C</span><h3>Confidencialidade</h3><p style="font-size:0.88rem;color:var(--muted);">Acesso restrito via MFA FIDO2, RBAC/Zero Trust e criptografia AES-256-GCM.</p></div>
+                    <div class="card"><span class="tag">PILAR I</span><h3>Integridade</h3><p style="font-size:0.88rem;color:var(--muted);">Trilhas imutáveis SIEM, TLS 1.3 e controle rigoroso de alterações em código e bancos.</p></div>
+                    <div class="card"><span class="tag">PILAR A</span><h3>Disponibilidade</h3><p style="font-size:0.88rem;color:var(--muted);">Backups imutáveis 3-2-1-1-0, testes mensais de restore e resposta CSIRT 24/7.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="classificacao">
+            <div class="container">
+                <h2>Classificação de Dados (4 Níveis)</h2>
+                <p class="sub">Categorização oficial dos ativos da TechProz Inc. conforme criticidade, criptografia e regras de compartilhamento.</p>
+                <div class="grid-3" id="class-grid"></div>
+            </div>
+        </section>
+
+        <section id="diretrizes">
+            <div class="container">
+                <h2>Política de Segurança & Justificativas Técnicas</h2>
+                <p class="sub">Filtre por categoria ou pesquise termos. Clique em "Justificativa Técnica" em cada módulo para entender o racional estratégico.</p>
+                <div class="toolbar">
+                    <div class="filters" id="cat-filters"></div>
+                    <input type="text" id="search-input" placeholder="Buscar MFA, AES-256, BYOD, 3-2-1-1-0...">
+                </div>
+                <div class="grid-3" id="psi-grid"></div>
+            </div>
+        </section>
+
+        <section id="laboratorio">
+            <div class="container">
+                <h2>Laboratório Interativo de Segurança</h2>
+                <p class="sub">Valide a força e entropia de senhas no padrão TechProz Inc. e treine no simulador de 4 cenários reais.</p>
+                <div class="grid-3">
+                    <div class="card">
+                        <span class="tag">PSI-01 • Auditoria Local</span>
+                        <h3>Validador de Força de Senha</h3>
+                        <input type="password" id="pwd-field" style="width:100%;margin-top:0.5rem;" placeholder="Digite uma senha (>=14 caracteres)...">
+                        <div class="bar-wrap"><div id="pwd-fill" class="bar-fill"></div></div>
+                        <p id="pwd-status" style="font-size:0.85rem;color:var(--muted);margin-bottom:0.8rem;">Aguardando entrada...</p>
+                        <button id="gen-pass" class="btn btn-primary">Gerar Passphrase Segura</button>
+                    </div>
+                    <div class="card" id="quiz-area"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="equipe">
+        <div class="container">
+            <h3>TechProz Inc. — Política de Segurança da Informação (PSI v2.0)</h3>
+            <p style="font-size:0.88rem;color:#94a3b8;margin-top:0.35rem;">Documento PSI-TPZ-2026-v2.0 • Conformidade ISO/IEC 27001, NIST Zero Trust e LGPD.</p>
+
+            <div class="team-panel">
+                <strong style="color:#38bdf8;font-size:1rem;">Equipe de Especialistas em Segurança da Informação:</strong>
+                <ul class="team-grid">
+                    <li>01. Especialista 01 (Editar Nome)<span>CISO &amp; Líder de Segurança da Informação</span></li>
+                    <li>02. Especialista 02 (Editar Nome)<span>Arquiteto Zero Trust &amp; Controle de Acesso</span></li>
+                    <li>03. Especialista 03 (Editar Nome)<span>Engenheiro de Criptografia &amp; Redes</span></li>
+                    <li>04. Especialista 04 (Editar Nome)<span>Especialista em Governança, SOC &amp; LGPD</span></li>
+                </ul>
+            </div>
+
+            <p style="font-size:0.8rem;color:#64748b;">© 2026 TechProz Inc. — Hospedado no GitHub Pages.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
